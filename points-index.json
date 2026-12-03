@@ -144,7 +144,7 @@
     },
     {
       "id": "italy",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "IT"
       ],
@@ -812,20 +812,20 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/italy-cameras.json",
-        "bytes": 536002,
-        "sha256": "4e3b6b01dc897ce7f5e59139b31a085fd2b3c85c4994bcf11690adcbe1adc545",
-        "count": 5306
+        "bytes": 539591,
+        "sha256": "afb41971160cd7eeb119e1382135b798f36694a42748d88ebe14614191062a0f",
+        "count": 5335
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/italy-passes.json",
-        "bytes": 432270,
-        "sha256": "eabb23c85cf3b2b5d044733efa891f84df35507975245c494d6e2f96eee81e5e",
-        "count": 4316
+        "bytes": 432196,
+        "sha256": "36da2f2b0c041961cda9c8456890f6cf2d5c92a092955d8a57c67a8fc81e8be8",
+        "count": 4315
       }
     },
     {
       "id": "andorra",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "AD"
       ],
@@ -852,7 +852,7 @@
     },
     {
       "id": "liechtenstein",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "LI"
       ],
@@ -879,7 +879,7 @@
     },
     {
       "id": "luxembourg",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "LU"
       ],
@@ -906,7 +906,7 @@
     },
     {
       "id": "malta",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "MT"
       ],
@@ -933,7 +933,7 @@
     },
     {
       "id": "monaco",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "MC"
       ],
@@ -960,7 +960,7 @@
     },
     {
       "id": "albania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "AL"
       ],
@@ -986,14 +986,14 @@
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/albania-passes.json",
-        "bytes": 2117,
-        "sha256": "cc98483c18f359f09745581526d4192a9482c4b3718e6bd2f6fb62152db17ad4",
-        "count": 23
+        "bytes": 2215,
+        "sha256": "0a2c2b9ce76bcbaacb41dd1259506c8b437b774f0434a9f54b548e6688dd4d9a",
+        "count": 24
       }
     },
     {
       "id": "austria",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "AT"
       ],
@@ -1073,15 +1073,15 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/austria-cameras.json",
-        "bytes": 147629,
-        "sha256": "b24200723f7e0e14580e8cd41f6ab5e7bf68a20add10a5d92e05e2e91fde3dd3",
-        "count": 1442
+        "bytes": 148393,
+        "sha256": "2f332ebed922d40019843a78d28b802b4998b7b9d3b963d474abc4f2f9bdd61d",
+        "count": 1450
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/austria-passes.json",
-        "bytes": 109178,
-        "sha256": "28b9933d47476872ed919b08c1b7238af56a61f76f970d2acdd06e5bf28b9465",
-        "count": 1123
+        "bytes": 109263,
+        "sha256": "a1df4c7425f9f59b9ec4d1563849b6a834d50270932b2b4b4a97c6a9922f004b",
+        "count": 1124
       }
     },
     {
@@ -1131,7 +1131,7 @@
     },
     {
       "id": "belgium",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "BE"
       ],
@@ -1187,20 +1187,20 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/belgium-cameras.json",
-        "bytes": 166884,
-        "sha256": "53e9b1a16aa13623be8af3083deb0dd0860e88ab48f3508f7d7b85e4fce97e03",
-        "count": 1636
+        "bytes": 168544,
+        "sha256": "68464c14e66cd344ee865f2a059f876e182c1d4ce6dc87f2dbafbc03ab8b8d68",
+        "count": 1650
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/belgium-passes.json",
-        "bytes": 5509,
-        "sha256": "0d8179e8e30c2c119415f0b5b0319bf081fab915f4b35027f70d936a53628356",
-        "count": 55
+        "bytes": 6202,
+        "sha256": "dabb883c38cff0824f611f1e3007797c3e1f4c7804e5321d4593878210e5e72a",
+        "count": 62
       }
     },
     {
       "id": "bosnia-herzegovina",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "BA"
       ],
@@ -1244,8 +1244,8 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/bosnia-herzegovina-cameras.json",
-        "bytes": 25815,
-        "sha256": "f591e85b5e6f8522d279dc399be4e5de58ba7f445670878abb34b1d98cc262e8",
+        "bytes": 25845,
+        "sha256": "c1238a5c505bbb9970ed46c29fa4dd33d7c1e5a6371607bdd2a485191a169c60",
         "count": 249
       },
       "passes": {
@@ -1257,7 +1257,7 @@
     },
     {
       "id": "bulgaria",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "BG"
       ],
@@ -1289,9 +1289,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/bulgaria-cameras.json",
-        "bytes": 8031,
-        "sha256": "01de5de9b4fc55fcc3bf8a95cc92e3d7e4f67951bc75a872fcfbb88fc81bec69",
-        "count": 77
+        "bytes": 8353,
+        "sha256": "26bd563d9256943eae4102eb57efaf864b9f8c00dc2365f90db9ef6c2c15ee39",
+        "count": 80
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/bulgaria-passes.json",
@@ -1302,7 +1302,7 @@
     },
     {
       "id": "croatia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "HR"
       ],
@@ -1340,20 +1340,20 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/croatia-cameras.json",
-        "bytes": 115551,
-        "sha256": "697852cc51c741ece031da883f486d90ed191ac7005c7ac1ba9fa7747c5b1e90",
-        "count": 1042
+        "bytes": 115473,
+        "sha256": "5296d8d6a61348bb277b9ef6ec5dac0d7e3362721ece7492a6de0bdcdca7c2d1",
+        "count": 1041
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/croatia-passes.json",
-        "bytes": 4123,
-        "sha256": "60441ad43cfff382e207b88d757a06e582076fd4adbcc93a473310c555323478",
-        "count": 45
+        "bytes": 4211,
+        "sha256": "e02f4263c780bb5f28cd5d361b1a2b8a9a3db12f57abde1e257a0b05023fbd18",
+        "count": 46
       }
     },
     {
       "id": "cyprus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "CY"
       ],
@@ -1367,8 +1367,8 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/cyprus-cameras.json",
-        "bytes": 25773,
-        "sha256": "dfad9a6138231a452aa8d48096d1dee19031370a4de83e3faeac85c2724f3c7b",
+        "bytes": 25789,
+        "sha256": "21e588585385b292e9b421c0966b63d77b18a3bcefd2cca92dd622b4242f6700",
         "count": 235
       },
       "passes": {
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "czech-republic",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "CZ"
       ],
@@ -1436,9 +1436,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/czech-republic-cameras.json",
-        "bytes": 194485,
-        "sha256": "be0407b03b696e487b1aba6230b4d74d60b06ccec97f6c6c4c45839dddf7a385",
-        "count": 1779
+        "bytes": 194586,
+        "sha256": "5f6dea93a4472a60427370c9c0e5344b29af094a9ea6ea39054b9ed2fb92f592",
+        "count": 1780
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/czech-republic-passes.json",
@@ -1449,7 +1449,7 @@
     },
     {
       "id": "denmark",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "DK"
       ],
@@ -1506,7 +1506,7 @@
     },
     {
       "id": "estonia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "EE"
       ],
@@ -1545,7 +1545,7 @@
     },
     {
       "id": "faroe-islands",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "FO"
       ],
@@ -1572,7 +1572,7 @@
     },
     {
       "id": "finland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "FI"
       ],
@@ -1670,9 +1670,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/finland-cameras.json",
-        "bytes": 97191,
-        "sha256": "94eef0644e81ab5fc3bc8202de38c64a20b141d4ef42c98804691d08e8c2e269",
-        "count": 933
+        "bytes": 97294,
+        "sha256": "a5f26e5dd568156d8865523e0c4fe57b950f37f30bfecafd2e17654f93b30338",
+        "count": 934
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/finland-passes.json",
@@ -2208,7 +2208,7 @@
     },
     {
       "id": "germany",
-      "rev": "2026-10-31",
+      "rev": "2026-12-01",
       "countries": [
         "DE"
       ],
@@ -2552,20 +2552,20 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/germany-cameras.json",
-        "bytes": 564502,
-        "sha256": "76d3e37c4eb05552f799be2e273498bbabf68b87607b1ea9fe610349176481a9",
+        "bytes": 564623,
+        "sha256": "e4bb1fc2dc705728f4e952435bb565bae3a155250dfb7c16e549d0d78c575165",
         "count": 5209
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/germany-passes.json",
-        "bytes": 30601,
-        "sha256": "2762c8fd884c73e7bed472c075e66851944dc423b0112cbbbc72e994bf493ef1",
-        "count": 322
+        "bytes": 30883,
+        "sha256": "5f584c385c6a6e36baa74cdd4cab2ee2a5c4412d46e2e43ce627b05a4e321304",
+        "count": 325
       }
     },
     {
       "id": "great-britain",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "GB"
       ],
@@ -2867,9 +2867,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/great-britain-cameras.json",
-        "bytes": 366692,
-        "sha256": "b2b188d5a766f2c27ba724e3e515de503f5615ef4c1ff78af1761161297903f0",
-        "count": 3524
+        "bytes": 368706,
+        "sha256": "3141ca566bdcab91960aece531829d9531fd0c63f21038950092e84afc53111e",
+        "count": 3535
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/great-britain-passes.json",
@@ -2880,7 +2880,7 @@
     },
     {
       "id": "greece",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "GR"
       ],
@@ -3003,7 +3003,7 @@
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/greece-cameras.json",
         "bytes": 38815,
-        "sha256": "8768ccbcc7eeff353109ce8eee2796894855180f2623f64fcd9eaae17dd779f3",
+        "sha256": "e5f51be01b898643b8719e77a083c454ebb398fcaac9f56e6b5313f827362570",
         "count": 424
       },
       "passes": {
@@ -3015,7 +3015,7 @@
     },
     {
       "id": "guernsey-jersey",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "GG"
       ],
@@ -3042,7 +3042,7 @@
     },
     {
       "id": "hungary",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "HU"
       ],
@@ -3068,9 +3068,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/hungary-cameras.json",
-        "bytes": 47544,
-        "sha256": "91425b421f5bd444df580c50447a9e7306d24aa3d9f8fd2f6c8a04440b2741e0",
-        "count": 428
+        "bytes": 60249,
+        "sha256": "b1bcdeb85c32974cc06f37a60930389ad6e5836d6806b14e1611d038cd4c3e7a",
+        "count": 550
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/hungary-passes.json",
@@ -3081,7 +3081,7 @@
     },
     {
       "id": "iceland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "IS"
       ],
@@ -3135,7 +3135,7 @@
     },
     {
       "id": "kosovo",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "XK"
       ],
@@ -3162,7 +3162,7 @@
     },
     {
       "id": "latvia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "LV"
       ],
@@ -3189,7 +3189,7 @@
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/latvia-cameras.json",
         "bytes": 18303,
-        "sha256": "ee70f56afb992090d5a9f669a888fbe551e5c1484b1fd9e3da4f47fa3426b66a",
+        "sha256": "b4fc884b01320d165c5ca9cf11ef5facf3dafc4fe87f107ebc372d4283f8f41a",
         "count": 168
       },
       "passes": {
@@ -3240,7 +3240,7 @@
     },
     {
       "id": "macedonia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "MK"
       ],
@@ -3254,9 +3254,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/macedonia-cameras.json",
-        "bytes": 17114,
-        "sha256": "164ba9f70e040101d96983224dd6ceabc1ecd5fc5525d55f80731b378ae5f63c",
-        "count": 178
+        "bytes": 21850,
+        "sha256": "edc558907fdfd88cb948fe8442139faab2ff2c1a75afe15d2bde8cf9d2bcf8d9",
+        "count": 219
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/macedonia-passes.json",
@@ -3267,7 +3267,7 @@
     },
     {
       "id": "moldova",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "MD"
       ],
@@ -3300,7 +3300,7 @@
     },
     {
       "id": "montenegro",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "ME"
       ],
@@ -3327,7 +3327,7 @@
     },
     {
       "id": "netherlands",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "NL"
       ],
@@ -3407,9 +3407,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/netherlands-cameras.json",
-        "bytes": 89374,
-        "sha256": "572a20ca9a4e6ffc7f127a5629ff407892f55190e3642d4ac78c4e4dcf55552e",
-        "count": 897
+        "bytes": 90309,
+        "sha256": "e435b3804345d02901bd07efa7a37c1642c1a81a4fb6bd09e491455dbe3c2ae1",
+        "count": 905
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/netherlands-passes.json",
@@ -3420,7 +3420,7 @@
     },
     {
       "id": "norway",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "NO"
       ],
@@ -3585,7 +3585,7 @@
     },
     {
       "id": "poland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "PL"
       ],
@@ -3755,9 +3755,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/poland-cameras.json",
-        "bytes": 70143,
-        "sha256": "f8f2c0045458652f6f15b0404f429e266c29539b2a5d63fe6a799f08a427b8b4",
-        "count": 667
+        "bytes": 69839,
+        "sha256": "5f55cdd35b42e39ef5f3a27505b9f111ee92c33f625a28b62598d96a27ab6a50",
+        "count": 664
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/poland-passes.json",
@@ -3768,7 +3768,7 @@
     },
     {
       "id": "romania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "RO"
       ],
@@ -3848,9 +3848,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/romania-cameras.json",
-        "bytes": 40539,
-        "sha256": "3ef6962f7ab03409df7816c5f9ef61502b2cc28d165da78f06ab424e316c58ed",
-        "count": 356
+        "bytes": 40660,
+        "sha256": "0811d6ff7817cc16897b4df198de328b06c673a6696c3988d82965023ade3d91",
+        "count": 357
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/romania-passes.json",
@@ -3861,7 +3861,7 @@
     },
     {
       "id": "serbia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "RS"
       ],
@@ -3929,9 +3929,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/serbia-cameras.json",
-        "bytes": 55101,
-        "sha256": "d9bde62c8db963831a1af11dcbe5163e831a91f884cd9ffbda1482f2485a0459",
-        "count": 463
+        "bytes": 55222,
+        "sha256": "b95529b74ef9aabc75e279128f14b9026e6ee41750b7d05c750054c429617cc9",
+        "count": 464
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/serbia-passes.json",
@@ -3942,7 +3942,7 @@
     },
     {
       "id": "slovakia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "SK"
       ],
@@ -3981,7 +3981,7 @@
     },
     {
       "id": "slovenia",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "SI"
       ],
@@ -4019,8 +4019,8 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/slovenia-cameras.json",
-        "bytes": 31567,
-        "sha256": "8af4dcd339578a755d8e8dc17f417eca3012896aebd6057b1dec8098462a7786",
+        "bytes": 31588,
+        "sha256": "a0e5d1124483f519e34646552bac50229afddcafc0ae606c11640f59c2bd3ea2",
         "count": 278
       },
       "passes": {
@@ -4032,7 +4032,7 @@
     },
     {
       "id": "spain",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "ES"
       ],
@@ -4256,20 +4256,20 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/spain-cameras.json",
-        "bytes": 277849,
-        "sha256": "4cf4e727d26b6db7099daa8ab9e86a4107ccfd74d262e863f6d6efe3ae54c175",
-        "count": 2505
+        "bytes": 279344,
+        "sha256": "2cbeb89012db33484c19188be98e8ae4696fc59090e148862a90bb7244ec6ea3",
+        "count": 2519
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/spain-passes.json",
-        "bytes": 354953,
-        "sha256": "33928a9f9d98d256861e88c85465fcc34bafae9a1ed0282f3e7b4e0ccabb0365",
-        "count": 3651
+        "bytes": 354627,
+        "sha256": "73de9b3caa7ed8224a3aff229725529cd88fa49b597dc460e0cec5845f9915d5",
+        "count": 3647
       }
     },
     {
       "id": "sweden",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "SE"
       ],
@@ -4397,9 +4397,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/sweden-cameras.json",
-        "bytes": 262894,
-        "sha256": "9d755f72649dce9525245e808a03143687d3d56dbb6b56fafcd6454522b25f2c",
-        "count": 2482
+        "bytes": 262791,
+        "sha256": "a7b66765f0f941d654753aa52314b0dec7636cc020424c4e1f732bb26e33413b",
+        "count": 2481
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/sweden-passes.json",
@@ -4485,7 +4485,7 @@
     },
     {
       "id": "ukraine",
-      "rev": "2026-11-01",
+      "rev": "2026-12-01",
       "countries": [
         "UA"
       ],
@@ -4583,9 +4583,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/ukraine-cameras.json",
-        "bytes": 78176,
-        "sha256": "d517654d4bd552ad204c311bf6e43cb43395a5e6899969717b4895d685d7b92b",
-        "count": 686
+        "bytes": 78399,
+        "sha256": "92c22d040caedff0559d6212f821d42ed70f32f32565a51e01d2e46d658945e7",
+        "count": 688
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/ukraine-passes.json",
