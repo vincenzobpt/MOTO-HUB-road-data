@@ -75,7 +75,7 @@ jobs:
         run: |
           url=$(python3 -c "import json,os; print(next(e['source'] for e in json.load(open('regions.json'))['extracts'] if e['id']==os.environ['ID']))")
           mkdir -p work
-          curl -fsSL --retry 3 --retry-all-errors -o "work/$ID.osm.pbf" "$url"
+          curl -fsSL --retry 5 --retry-delay 60 --retry-all-errors -o "work/$ID.osm.pbf" "$url"
           echo "REV=$(osmium fileinfo -g header.option.osmosis_replication_timestamp work/$ID.osm.pbf | cut -c1-10)" >> "$GITHUB_ENV"
           ls -l work
 

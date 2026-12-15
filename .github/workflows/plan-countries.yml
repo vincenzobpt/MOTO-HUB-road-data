@@ -76,7 +76,7 @@ jobs:
       - name: Download the extract
         run: |
           mkdir pbfs
-          curl -fsSL --retry 3 --retry-all-errors -o "pbfs/$ID.osm.pbf" "$URL"
+          curl -fsSL --retry 5 --retry-delay 60 --retry-all-errors -o "pbfs/$ID.osm.pbf" "$URL"
           ls -l pbfs
 
       - name: Plan the regions
