@@ -4410,7 +4410,7 @@
     },
     {
       "id": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "CH"
       ],
@@ -4472,14 +4472,14 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/switzerland-cameras.json",
-        "bytes": 62700,
-        "sha256": "4fd492bcd8fac01aaaf8e3c5cea7c1dcd6b570ae4bd01590c5f6da24863e2ebf",
-        "count": 611
+        "bytes": 63142,
+        "sha256": "aab6f630d81abd10dff95f106120ee58957044a42913a141d3d837274a83f086",
+        "count": 615
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/switzerland-passes.json",
-        "bytes": 79334,
-        "sha256": "c2edba73d0f7beb02fe363ad175bd6b39a5dacb3084c1d94a6aa7a2284ef8a46",
+        "bytes": 79359,
+        "sha256": "6a36e522d61c9c20e85836cbb81430a6438db91cede32edde861d9dd7e265851",
         "count": 824
       }
     },

@@ -11100,7 +11100,7 @@
     {
       "id": "ch-1",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.3025495,
@@ -11111,15 +11111,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-1-pois.json.gz",
-        "bytes": 397951,
-        "sha256": "5883a8d7db63bf95b91e17d27a123195ae3679994a9095d9051eb3c1bd872ad7",
-        "count": 12350
+        "bytes": 399841,
+        "sha256": "174f4381abfc59f36ab34f6babf7181d1d5e2fe528f28922645a96ee7dbba6d1",
+        "count": 12370
       }
     },
     {
       "id": "ch-2",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.3025495,
@@ -11130,15 +11130,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-2-pois.json.gz",
-        "bytes": 920889,
-        "sha256": "0078c4e6c08cbcf7a9eadc431e9bc563eb3b651512178a571cb94423eeeaa8fe",
-        "count": 27618
+        "bytes": 924249,
+        "sha256": "7a70a8732a067c8fdc03c96605a9bce6114bc31479b451f390d0ee4cf212c8d4",
+        "count": 27688
       }
     },
     {
       "id": "ch-3",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.803839,
@@ -11149,15 +11149,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-3-pois.json.gz",
-        "bytes": 151145,
-        "sha256": "13f69fbf6c6a59593fd46248538412d3f861a4b4665d79700a718c6ad27ebdd3",
-        "count": 4916
+        "bytes": 152039,
+        "sha256": "cae6001c0be3593ba1dbb2e73cb3fba8cad867c6c2c203fb82b633bfd7729e2c",
+        "count": 4937
       }
     },
     {
       "id": "ch-4",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.803839,
@@ -11168,15 +11168,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-4-pois.json.gz",
-        "bytes": 242565,
-        "sha256": "98fb463aad0b1643bf962afb8adaf52e29eac5b9d4f1846d8641a6afd31114b2",
-        "count": 7652
+        "bytes": 244655,
+        "sha256": "47bd851d91d445c2e8e0b5bee91a08fa1d3c4864934bb161030e66938b0e9fc6",
+        "count": 7710
       }
     },
     {
       "id": "ch-5",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.803839,
@@ -11187,15 +11187,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-5-pois.json.gz",
-        "bytes": 533593,
-        "sha256": "0afcf0b977b8c9154850afaa1e409b19fa3a5df97d99179411d5c4ef8b61b6ee",
-        "count": 16154
+        "bytes": 537007,
+        "sha256": "89ad201b9c2218a93a7629d143069d4800d07e99c0424ab21e8461fcfdd55634",
+        "count": 16238
       }
     },
     {
       "id": "ch-6",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.803839,
@@ -11206,15 +11206,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-6-pois.json.gz",
-        "bytes": 599503,
-        "sha256": "6db2f8528238437c8c3c216ce614720642da4a411246210423a41aeb53a2e545",
-        "count": 18932
+        "bytes": 601777,
+        "sha256": "9a4d93c1b3af8977d88680ef75e24e74ea094a4d63b50882ac1f1c75577d293c",
+        "count": 19007
       }
     },
     {
       "id": "ch-7",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.806418,
@@ -11225,15 +11225,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-7-pois.json.gz",
-        "bytes": 576356,
-        "sha256": "2cdc9c96c643b30bf0e208e55254a6f3fc2429630734195e5d1207aee5cff891",
-        "count": 17927
+        "bytes": 579360,
+        "sha256": "4ab5ecf0ba5b3f6ef4014d945389c4dcd7c38fbd706080ab4d3e8f7dda9c016d",
+        "count": 17998
       }
     },
     {
       "id": "ch-8",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.806418,
@@ -11244,15 +11244,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-8-pois.json.gz",
-        "bytes": 535508,
-        "sha256": "9bbeb3b55cf0f9019ecdfb7da125656fd3884c4e3dbff1642d77fedc943169b1",
-        "count": 17935
+        "bytes": 537869,
+        "sha256": "ea2e2b6d8ae1765b79cb289e69e274db9bfa9e968aba168b33aec4725a072fef",
+        "count": 17991
       }
     },
     {
       "id": "ch-9",
       "extract": "switzerland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.806418,
@@ -11263,9 +11263,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-switzerland/ch-9-pois.json.gz",
-        "bytes": 553376,
-        "sha256": "ba5ca8b817a3f4289a30ea7220f9e5bce1e58a95a0e7805a5ce10876c2aed843",
-        "count": 19170
+        "bytes": 556438,
+        "sha256": "96c7594eb89a96718d60876255941f22e43324391e294982753c13c372a2f2ea",
+        "count": 19260
       }
     },
     {
