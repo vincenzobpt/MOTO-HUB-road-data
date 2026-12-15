@@ -1683,7 +1683,7 @@
     },
     {
       "id": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "FR"
       ],
@@ -2195,15 +2195,15 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/france-cameras.json",
-        "bytes": 407971,
-        "sha256": "35c8ef8ee8085b0ea39d806fda03fad10a47a8c0f4e9527006e98dffcb645388",
-        "count": 3929
+        "bytes": 408974,
+        "sha256": "171efdab3d2c13872c0c1c26beaad9a026dc67dad847ca9f35e398bc9a6f971d",
+        "count": 3937
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/france-passes.json",
-        "bytes": 387867,
-        "sha256": "a1561dc1765d62b886424861a71079c1affc5d750b7c805fe954685956c50ee5",
-        "count": 3991
+        "bytes": 387922,
+        "sha256": "8055e18972fa4a39e17c1027c207f80c3b7a2de18d536c1226d206ff605394ea",
+        "count": 3992
       }
     },
     {

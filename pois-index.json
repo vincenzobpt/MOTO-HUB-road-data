@@ -3994,7 +3994,7 @@
     {
       "id": "fr-1",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.7819174,
@@ -4005,15 +4005,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-1-pois.json.gz",
-        "bytes": 128899,
-        "sha256": "a8b906352819014e527c1e221da69d8f3c14b621eade50aa0909377d101c53c8",
-        "count": 3700
+        "bytes": 129694,
+        "sha256": "b7380cfbbed36148c007c5089e64b9b1032a5efa211f01f27d20eb4da760e645",
+        "count": 3731
       }
     },
     {
       "id": "fr-2",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.7819174,
@@ -4024,15 +4024,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-2-pois.json.gz",
-        "bytes": 9295,
-        "sha256": "2681cb0c4aae74ed7a7789548d42f269ac38dbc0ebfdca84912375dd5c15b6e6",
-        "count": 234
+        "bytes": 9493,
+        "sha256": "f30722045fcd14b5ccdfa069377728b7781ba56c96661783013956339d89781a",
+        "count": 241
       }
     },
     {
       "id": "fr-3",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.1450339,
@@ -4043,15 +4043,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-3-pois.json.gz",
-        "bytes": 216685,
-        "sha256": "53c42f6db53bc4f7e787cba3d27864de4a8348303a3fcae6d8aacba3ece6ea01",
-        "count": 6257
+        "bytes": 217296,
+        "sha256": "c09e2a52bd83e054e442a9c1d08ad59eca57a5685aea5ed3998aa1a811a0c53d",
+        "count": 6288
       }
     },
     {
       "id": "fr-4",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.1450339,
@@ -4062,15 +4062,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-4-pois.json.gz",
-        "bytes": 427192,
-        "sha256": "0b93732ec66a8b16fb62ff58c45b9b59c427e9ef3424517a5d4a373988b9900c",
-        "count": 11949
+        "bytes": 429599,
+        "sha256": "4b7aecffecd32a54f75291ddd0623ce68cfd5aed04ef7d88191b2559b3b62321",
+        "count": 12045
       }
     },
     {
       "id": "fr-5",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.1450339,
@@ -4081,15 +4081,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-5-pois.json.gz",
-        "bytes": 236772,
-        "sha256": "07af9787e4d52e7ea4cda2b6a51a1735ee333977ed58ca4716a5a6ebc2fb15a3",
-        "count": 6676
+        "bytes": 239254,
+        "sha256": "3b82b885080aadb3a00b4c9ee2c50a95c8f5c77656363321fcb31d4d8444c534",
+        "count": 6759
       }
     },
     {
       "id": "fr-6",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4100,15 +4100,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-6-pois.json.gz",
-        "bytes": 231275,
-        "sha256": "d5d83c2a4c29b7d284970993209a03df92d432fb73ee0a5f148519a37e9ed246",
-        "count": 7119
+        "bytes": 232833,
+        "sha256": "61b4738e0151aa838d99c2a481df254d673f4879290c4b0b45d811e92bff6fe2",
+        "count": 7163
       }
     },
     {
       "id": "fr-7",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4119,15 +4119,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-7-pois.json.gz",
-        "bytes": 415178,
-        "sha256": "5d528e2af5a6be2198e769db1d003131c53352141cb92ca9eb0f9608562b1382",
-        "count": 12233
+        "bytes": 420360,
+        "sha256": "7d6f6d0d4613f8436bbcc6d3e23033b9ec47de4fe9a204d9c62ccc092e4e1c50",
+        "count": 12487
       }
     },
     {
       "id": "fr-8",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4138,15 +4138,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-8-pois.json.gz",
-        "bytes": 396373,
-        "sha256": "320516c39bb03eec12c4992d4d452ec21ec0c79a0aec5b2df1c2527907291f73",
-        "count": 11746
+        "bytes": 397371,
+        "sha256": "90f2be86780d0be2dad43490f477a0d74f8a13df21c91f53ea976c5eef141d7e",
+        "count": 11804
       }
     },
     {
       "id": "fr-9",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 49.5081503,
@@ -4157,15 +4157,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-9-pois.json.gz",
-        "bytes": 149683,
-        "sha256": "9f82ba70c8b65b8f2904d30dc106ad7fa24374d7339f12e7fd7d4da65e828a88",
-        "count": 4221
+        "bytes": 150467,
+        "sha256": "17d9c76216910267f9891df3e3f25b8a0d2bff30fe2e86018b1a9cd2d312b41c",
+        "count": 4237
       }
     },
     {
       "id": "fr-10",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4176,15 +4176,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-10-pois.json.gz",
-        "bytes": 382211,
-        "sha256": "b8d55e2ee6e753528fdbc20924874fcd05122fe1ace131ecc00640897d924307",
-        "count": 11267
+        "bytes": 385093,
+        "sha256": "6762f3e2d72776f12e7880c349c79bc1974d9c52489ba4843b1e03deccf3fb16",
+        "count": 11368
       }
     },
     {
       "id": "fr-11",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4195,15 +4195,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-11-pois.json.gz",
-        "bytes": 412981,
-        "sha256": "39d24d517731f295cf670d4bfacf9cc3e3756340af424fdff970f89559cad3f3",
-        "count": 11562
+        "bytes": 413720,
+        "sha256": "e0aa23f439fb21912eaf809a9bd98ea5ce01b183da8c21aed3ad5543bb338708",
+        "count": 11595
       }
     },
     {
       "id": "fr-12",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4214,15 +4214,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-12-pois.json.gz",
-        "bytes": 344873,
-        "sha256": "8c7c5749778770b2fc4daada2a91c3b2b8ced8101efeacc78185bd4c4fe7b427",
-        "count": 9671
+        "bytes": 345671,
+        "sha256": "dbbc04f57a1b2880da12ebfed61a1dbc69e6dd6afc47c04a736bb182e6019e6f",
+        "count": 9729
       }
     },
     {
       "id": "fr-13",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4233,15 +4233,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-13-pois.json.gz",
-        "bytes": 152631,
-        "sha256": "b97fac86319e8e8b919019dc6f1425df6550fc16b4d0aa16d4b0fe7f365c48c5",
-        "count": 4276
+        "bytes": 152321,
+        "sha256": "b308017bfbede3b5a910a5de73be15a08a018eccf4fd332a8d372137c60a09c0",
+        "count": 4287
       }
     },
     {
       "id": "fr-14",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.8712667,
@@ -4252,15 +4252,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-14-pois.json.gz",
-        "bytes": 1070413,
-        "sha256": "19298a7b2700152b891d95b5a2bc0a03b542e235127f151475074c8d411cc53d",
-        "count": 29696
+        "bytes": 1074318,
+        "sha256": "ac8b068c391b8eeb3786d1cb3e8c8ad3962f56e4d2eb7002a922a1e1f781504b",
+        "count": 29812
       }
     },
     {
       "id": "fr-15",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.2343832,
@@ -4271,15 +4271,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-15-pois.json.gz",
-        "bytes": 211152,
-        "sha256": "d99541af4c43332f63bce519821761a0fd373b0dfb444812fb021fb29f29c4d5",
-        "count": 6554
+        "bytes": 211261,
+        "sha256": "553d22865af9227b12ceb3d69447a638d30f7b89f2067e5c04749d373877a96d",
+        "count": 6565
       }
     },
     {
       "id": "fr-16",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.2343832,
@@ -4290,15 +4290,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-16-pois.json.gz",
-        "bytes": 193011,
-        "sha256": "bad54cef84226b31e09320539738b9fc8204afa668ff6f71cf3625f02bcace48",
-        "count": 5934
+        "bytes": 193004,
+        "sha256": "c8374b691ce5d3cb0311840ba4a51a76aea95eaaad3ac08c380a5a52c8b9ff1a",
+        "count": 5939
       }
     },
     {
       "id": "fr-17",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.2343832,
@@ -4309,15 +4309,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-17-pois.json.gz",
-        "bytes": 166741,
-        "sha256": "244d83fe9482f698f8c2c43f58ee113beb748d8c93afbe9557ac3bbef37b04f2",
-        "count": 5101
+        "bytes": 166878,
+        "sha256": "7b030589577b9a7e4380f51f5699e44e61e867895851538bf805cb0da75c9a67",
+        "count": 5117
       }
     },
     {
       "id": "fr-18",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.2343832,
@@ -4328,15 +4328,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-18-pois.json.gz",
-        "bytes": 153964,
-        "sha256": "bdcc9eb25aa9ec2d3cc725b5fe8a8f0f78774fed06b4e39a1d3c8869a325e803",
-        "count": 4168
+        "bytes": 155249,
+        "sha256": "eac4197f23c1d5fb0c11ef565d05d7579bba7c4871a25e421e0be091a2a71c9a",
+        "count": 4206
       }
     },
     {
       "id": "fr-19",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 48.2343832,
@@ -4347,15 +4347,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-19-pois.json.gz",
-        "bytes": 2108678,
-        "sha256": "de33782bbe99fca60115045e4b9f63696b9b15617f0d581bb98417515da1a87d",
-        "count": 57778
+        "bytes": 2117409,
+        "sha256": "953cf69a28629077e6f7254719320e91526a06e4314dd3e3735be49168d483c1",
+        "count": 57956
       }
     },
     {
       "id": "fr-20",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4366,15 +4366,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-20-pois.json.gz",
-        "bytes": 426661,
-        "sha256": "1362a513a7a83b46b049873fd29d9c2bab8907e9ffb1a085f78292aa2a0447e8",
-        "count": 13592
+        "bytes": 429874,
+        "sha256": "db6b7f1b77ca8ddbda4afbbe1479dbc88087e22830451befe87f09f672be9d63",
+        "count": 13664
       }
     },
     {
       "id": "fr-21",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4385,15 +4385,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-21-pois.json.gz",
-        "bytes": 309467,
-        "sha256": "a8f5d358ff56969964a2371d5623fe3742d9fc5928f10bba866ba67c6590f60e",
-        "count": 9449
+        "bytes": 312241,
+        "sha256": "d4c821e222ea6be4e49bf64b8adb065a054e66f1af80cf0c6f987c885bab304b",
+        "count": 9519
       }
     },
     {
       "id": "fr-22",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4404,15 +4404,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-22-pois.json.gz",
-        "bytes": 224707,
-        "sha256": "b97a8c14fb537325b1de9cf8c042f4ceaa993c920d712e247b2ee68ed6452f8f",
-        "count": 6792
+        "bytes": 225468,
+        "sha256": "88767b95b7e35190e28ab67497b8846aa44a368eae76f04b4fc07894955c31d0",
+        "count": 6828
       }
     },
     {
       "id": "fr-23",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4423,15 +4423,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-23-pois.json.gz",
-        "bytes": 370005,
-        "sha256": "decf4f33909f2d7208ce0bd0eaf969fec740aa1c5d82d6a023098c32685e6f20",
-        "count": 10671
+        "bytes": 372657,
+        "sha256": "ebbfce333a877164058bf61dd6479d21112bbf68645e8d2e38db9cf78e5221a7",
+        "count": 10789
       }
     },
     {
       "id": "fr-24",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4442,15 +4442,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-24-pois.json.gz",
-        "bytes": 324325,
-        "sha256": "848759764404ca0069da4e87ec81afcfa6e3e19fd50ff741db0fab032d551ca6",
-        "count": 9778
+        "bytes": 323632,
+        "sha256": "d6ed531054f344c99c2cd9b0000975ab8ecec4bac14aea4ad9f23e84a7fead34",
+        "count": 9830
       }
     },
     {
       "id": "fr-25",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4461,15 +4461,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-25-pois.json.gz",
-        "bytes": 401630,
-        "sha256": "6b3d58979d56d388449f887d0e87fa4953a9c8f5d9a54ebb722375514ff58ae6",
-        "count": 11940
+        "bytes": 401360,
+        "sha256": "c72948018b69963e152227738f4eb51ff1c6a5023a4ba7f797e1ad4210503815",
+        "count": 11976
       }
     },
     {
       "id": "fr-26",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4480,15 +4480,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-26-pois.json.gz",
-        "bytes": 811340,
-        "sha256": "69a2b5bb6c229c6debc98c3f9ea9af0244e1b8a1014090c6033e2cac38d9390f",
-        "count": 24225
+        "bytes": 813204,
+        "sha256": "92b7cacf2ffe3b785dc76d0b7d7b204bcf6cae54818eedfdbe10b6528e114753",
+        "count": 24312
       }
     },
     {
       "id": "fr-27",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4499,15 +4499,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-27-pois.json.gz",
-        "bytes": 269318,
-        "sha256": "cf6021eb878a3c9cf74efb84696efa8378a35524f3b07e29b0be6fa65b8bb7a7",
-        "count": 8232
+        "bytes": 270734,
+        "sha256": "5f48c94b910ef1e5eb428fc81b48b7ef73e15caadbd3eb6cc896f2b103017950",
+        "count": 8296
       }
     },
     {
       "id": "fr-28",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4518,15 +4518,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-28-pois.json.gz",
-        "bytes": 280116,
-        "sha256": "b172f2ed494ef60dd723ef62ddc39bceae2476206fcc39076ec6665edf3bd34f",
-        "count": 8168
+        "bytes": 280877,
+        "sha256": "c72611dd01486b392e037de039a1b9f25c3827b4ec591ff0657e43ef67367bdf",
+        "count": 8180
       }
     },
     {
       "id": "fr-29",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4537,15 +4537,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-29-pois.json.gz",
-        "bytes": 182162,
-        "sha256": "9600c917c97cf412f24e515761afe5e826f09e8ed1e6d917ff147fff826812f6",
-        "count": 5319
+        "bytes": 183116,
+        "sha256": "702c2647a5b5da05fd333634db750b523cd0695c12be279c2eb15ce326e14f1d",
+        "count": 5348
       }
     },
     {
       "id": "fr-30",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 47.5974996,
@@ -4556,15 +4556,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-30-pois.json.gz",
-        "bytes": 185682,
-        "sha256": "f5437500838389f809f2a9fa315a2e70927170cc6804e0cb2024093d9dee8c91",
-        "count": 5258
+        "bytes": 184210,
+        "sha256": "dc2e2248797310e504423e491377c226c8f89e615e415e324053d37a9692b84d",
+        "count": 5226
       }
     },
     {
       "id": "fr-31",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4575,15 +4575,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-31-pois.json.gz",
-        "bytes": 14184,
-        "sha256": "80cc5d442dfaa9c205fa9fe5676adf8d19440a6f8e8bb334ee4fcb8c2b05ea70",
-        "count": 360
+        "bytes": 14146,
+        "sha256": "715c145a54480e0ff2c2bcf8335a0a58ca10621d43958f99c43e3d2bda1c42a3",
+        "count": 361
       }
     },
     {
       "id": "fr-32",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.9606161,
@@ -4594,15 +4594,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-32-pois.json.gz",
-        "bytes": 411876,
-        "sha256": "fd6d1180b41e52b19be96b9375e2cdafb043a0bbcc02aa77f5af900d364d6047",
-        "count": 12186
+        "bytes": 413880,
+        "sha256": "cbfd098573d9d3de59491f8952fe6328c387ad13897099ec1e0d3d58fb5ec1b9",
+        "count": 12251
       }
     },
     {
       "id": "fr-33",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.9606161,
@@ -4613,15 +4613,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-33-pois.json.gz",
-        "bytes": 264230,
-        "sha256": "ce6f4af53361f06e7a441c9c4153a241a2170527dc1abf35d8807009312e84cd",
-        "count": 8940
+        "bytes": 265252,
+        "sha256": "cedee241cc49ffbc91e6b188329b18c09525cad85b36aa20d70b24d79f8c3043",
+        "count": 8990
       }
     },
     {
       "id": "fr-34",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4632,15 +4632,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-34-pois.json.gz",
-        "bytes": 77472,
-        "sha256": "16e9f981ba643ad6784cac861dc71c12caf06dfa51e8b92f3a46105d6a38487b",
-        "count": 2723
+        "bytes": 77552,
+        "sha256": "a46cdcd8e21243a198967fc6c44c1b19e3d2593c738b7c3d90039242da368430",
+        "count": 2724
       }
     },
     {
       "id": "fr-35",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4651,15 +4651,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-35-pois.json.gz",
-        "bytes": 347730,
-        "sha256": "bd9fb96b86737ab93427e2e99bcd22690a3400723d56953723b967f5da6d381b",
-        "count": 11025
+        "bytes": 351920,
+        "sha256": "0e7d9d1838ed700b1c2e328adb9b5ac2f41305cf48db880abf9d2870b2bf1e8d",
+        "count": 11158
       }
     },
     {
       "id": "fr-36",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4670,15 +4670,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-36-pois.json.gz",
-        "bytes": 402408,
-        "sha256": "1fdd72dc1a2ec1d502467237ba037d51cd3d646b18b34108ee304a2adbb6ce37",
-        "count": 12409
+        "bytes": 404759,
+        "sha256": "fd20ba4aa6fc4ebfdba9adfd6d113744b46cbbfe80fa4b58b3819c8ffb108ce5",
+        "count": 12537
       }
     },
     {
       "id": "fr-37",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4689,15 +4689,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-37-pois.json.gz",
-        "bytes": 240374,
-        "sha256": "a889aaa891116b088bef27243d47fb83dc23a4df03265dda7b3e2464f926633d",
-        "count": 6851
+        "bytes": 241046,
+        "sha256": "1b5a4b6aa60cd8754a607bbd2dcd670552b2c362180114d47bde41069164b6ca",
+        "count": 6907
       }
     },
     {
       "id": "fr-38",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4708,15 +4708,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-38-pois.json.gz",
-        "bytes": 189634,
-        "sha256": "2247bc7118cdc92719aa6ae4b8a9b7ea45b99058ca08fc1a1301b0ad7ce8dade",
-        "count": 5735
+        "bytes": 189118,
+        "sha256": "e70336e99770d28e05ddfac12fbe3872d5ac262ed9a71b5cf55c3bf35a244c68",
+        "count": 5749
       }
     },
     {
       "id": "fr-39",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4727,15 +4727,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-39-pois.json.gz",
-        "bytes": 327688,
-        "sha256": "96e0535c69d5f5c0c5a4ff95148720d61483effc144a3fc29becfa01c4e99230",
-        "count": 12751
+        "bytes": 327714,
+        "sha256": "de71b9327c978dfdf0bc7b4d458aaf8cbaa30cb7ce6ff4dd95563895ef64b90b",
+        "count": 12792
       }
     },
     {
       "id": "fr-40",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4746,15 +4746,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-40-pois.json.gz",
-        "bytes": 436133,
-        "sha256": "4b23db08b2199874bc876167cf53133b9d084277341d4f6c0aa4029706da25ee",
-        "count": 12923
+        "bytes": 437516,
+        "sha256": "34288be5a039d2a4c6d65c456d61dc5767d5fed62d4a0c86346c7b57c64ecf4b",
+        "count": 12991
       }
     },
     {
       "id": "fr-41",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4765,15 +4765,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-41-pois.json.gz",
-        "bytes": 465201,
-        "sha256": "05dc9c3c47b90005913e7fa6d121b7c913ed1d9e158bf52717585417f1b0707e",
-        "count": 14394
+        "bytes": 465738,
+        "sha256": "326005c38117fa3ecb63676d8c6ae081fd2de614b1203b7f1dd71e5c3690fd16",
+        "count": 14446
       }
     },
     {
       "id": "fr-42",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4784,15 +4784,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-42-pois.json.gz",
-        "bytes": 208624,
-        "sha256": "28d83972cb5a7ed2fea67dd3208c74eba12e4a522f82ec56601df1bf2e99227d",
-        "count": 6683
+        "bytes": 208733,
+        "sha256": "8ac1898c2f9ab1a5f87d2a66739dac3b34163e1e23702eecd10562294e675dc4",
+        "count": 6700
       }
     },
     {
       "id": "fr-43",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 46.3237325,
@@ -4803,15 +4803,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-43-pois.json.gz",
-        "bytes": 175287,
-        "sha256": "1b00d2596cae7c720f823051e49eb78ecc0f5336654d66511d6b1c49b26c3f9e",
-        "count": 5294
+        "bytes": 175779,
+        "sha256": "6e1ba810e9f783af7d26e232a61369dc00fd84e72d9ad35814f0f20310918e5e",
+        "count": 5323
       }
     },
     {
       "id": "fr-44",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4822,15 +4822,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-44-pois.json.gz",
-        "bytes": 150536,
-        "sha256": "7d4e3762c1444c15c1284c1abbf21e6b79f93e73a9f1f11b38617ed554d0c447",
-        "count": 4557
+        "bytes": 150510,
+        "sha256": "cec8d747c1665d82a3e152e461041b59f9d53a15e01afd0be091767ead4b2a72",
+        "count": 4570
       }
     },
     {
       "id": "fr-45",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4841,15 +4841,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-45-pois.json.gz",
-        "bytes": 256795,
-        "sha256": "bf8a6ba9a777a8dc7b07cd9e167a8386abe4207ede78345fa88dcc5ad52e64d5",
-        "count": 7614
+        "bytes": 257498,
+        "sha256": "b952ea1e7da8e967fc1f1a834f5561ca8e20bf777a1ae646edcb17c1b99158e6",
+        "count": 7641
       }
     },
     {
       "id": "fr-46",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4860,15 +4860,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-46-pois.json.gz",
-        "bytes": 224632,
-        "sha256": "49e6bbf1b7e303bc616c6b047e81f8be89baa8c39b1d316b7e8bd916a914d0c4",
-        "count": 7312
+        "bytes": 225670,
+        "sha256": "7c06415acef4e215ecaf064db82f749a09b8edddff6b291981f6c820fe836df9",
+        "count": 7362
       }
     },
     {
       "id": "fr-47",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4879,15 +4879,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-47-pois.json.gz",
-        "bytes": 741209,
-        "sha256": "f72b05f92d780f3b43cd6ece5f8a3086c18da86162b2c9b5a73e3a6c83c96eec",
-        "count": 21007
+        "bytes": 743810,
+        "sha256": "8c36f5fe192899ea248c776028e0e0f1d726f7096f95a915ff519a008e96cf1d",
+        "count": 21090
       }
     },
     {
       "id": "fr-48",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4898,15 +4898,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-48-pois.json.gz",
-        "bytes": 297437,
-        "sha256": "f56eeb74e018779b3c374f1f6627776e95d533263652a6ba87bf6ff7130a6876",
-        "count": 9203
+        "bytes": 297484,
+        "sha256": "c0ccd0a96100cb9ed015617309db092e143868bc043be0374b4277d6108af016",
+        "count": 9224
       }
     },
     {
       "id": "fr-49",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.6868489,
@@ -4917,15 +4917,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-49-pois.json.gz",
-        "bytes": 235559,
-        "sha256": "2a5193730ec2ee7ecd740f94ff54a5817961d4e4dc4ea2630279635609ede956",
-        "count": 7882
+        "bytes": 235447,
+        "sha256": "4847e415d25e38ee8e89ff6e92df12404fd59db8f69208e3be0812861ea94c26",
+        "count": 7895
       }
     },
     {
       "id": "fr-50",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -4936,15 +4936,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-50-pois.json.gz",
-        "bytes": 368592,
-        "sha256": "da57d4f380907972ce9326a33bbf6c5fcea703b4092cfa4fd8d75000bf8db79e",
-        "count": 11126
+        "bytes": 368827,
+        "sha256": "1fea1169fe5fee789317af77d0cb290941f436a2309cb886bacdb8df88105b62",
+        "count": 11151
       }
     },
     {
       "id": "fr-51",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -4955,15 +4955,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-51-pois.json.gz",
-        "bytes": 317070,
-        "sha256": "45cc7a5ddbf3109eabf49accf7b06bad0ed03f69e539de31854991f712ff8d8b",
-        "count": 9478
+        "bytes": 316415,
+        "sha256": "d8a0987bd149553ec9fe10639377d83d5c05381dccf2280594bbdaded7416048",
+        "count": 9489
       }
     },
     {
       "id": "fr-52",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -4974,15 +4974,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-52-pois.json.gz",
-        "bytes": 253768,
-        "sha256": "50b5cea423a65b9ed94706595d29c82e5ee25fe98a5565ab35cfc1e839674bf9",
-        "count": 8449
+        "bytes": 253750,
+        "sha256": "9fe5efc3cdd0e0ab32696499f11c6780f8d94af1bc82730be387d1ced53ec99d",
+        "count": 8476
       }
     },
     {
       "id": "fr-53",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -4993,15 +4993,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-53-pois.json.gz",
-        "bytes": 88784,
-        "sha256": "a98bd756213cbcdf1fab63d1326b7d4b4c25667264ca19b9dd5f75c6a84096cb",
-        "count": 3092
+        "bytes": 88585,
+        "sha256": "f134dae69ae8feb977195dd9d7a07245f28a29209015663ee4bec373c7fd9dae",
+        "count": 3094
       }
     },
     {
       "id": "fr-54",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5012,15 +5012,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-54-pois.json.gz",
-        "bytes": 161310,
-        "sha256": "2c249c0245a0efa2f9ee043c1876e2ed6570bd7c0b125dd7197ec1bf04631bb3",
-        "count": 4725
+        "bytes": 161112,
+        "sha256": "a7b93f7f0e0c77c162646bc45ac286de78601273bc0a659d4cff24ce58e05a01",
+        "count": 4741
       }
     },
     {
       "id": "fr-55",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5031,15 +5031,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-55-pois.json.gz",
-        "bytes": 155993,
-        "sha256": "55f9e3537b808b6f4afd815f370913756f5908548e0ef965292a65e8673db43c",
-        "count": 5039
+        "bytes": 156780,
+        "sha256": "7085dec024ec9bd60c51389b1c58b88e3421f5f9c3a5a84755f96ac7cb24e1a2",
+        "count": 5090
       }
     },
     {
       "id": "fr-56",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5050,15 +5050,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-56-pois.json.gz",
-        "bytes": 308879,
-        "sha256": "a0af5a71fb8642e2d6916714d0fb547832a8fb8ed36f8e90c76ee263dd49f844",
-        "count": 9878
+        "bytes": 309914,
+        "sha256": "f2c15a40f75bffe736a9d367466a49e1d4d99dd67a158a17f1b06657c62c365c",
+        "count": 9944
       }
     },
     {
       "id": "fr-57",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5069,15 +5069,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-57-pois.json.gz",
-        "bytes": 218249,
-        "sha256": "6935dc13e65c200917bb831b4e56f83b9487eb85a94f48d7520031d31a337490",
-        "count": 6541
+        "bytes": 219005,
+        "sha256": "6d6c023b14dff8921113d7de66f395161f9e3722470289792b268368e54afb0b",
+        "count": 6578
       }
     },
     {
       "id": "fr-58",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5088,15 +5088,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-58-pois.json.gz",
-        "bytes": 363668,
-        "sha256": "e62fcaae3a80d4fb7631f0d4cf9a6eec539b01fede0eb9a4f219f00506b8a79e",
-        "count": 11367
+        "bytes": 363461,
+        "sha256": "11c681f251f03664995c2d984da60c7caa3896c1cd2c5275dd47035e66601916",
+        "count": 11372
       }
     },
     {
       "id": "fr-59",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 45.0499654,
@@ -5107,15 +5107,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-59-pois.json.gz",
-        "bytes": 457542,
-        "sha256": "13f2c78ba364556e2ef46baa4f09723245c8e4dbb84bf4bc9e5f5f61ea4a72ae",
-        "count": 15742
+        "bytes": 458246,
+        "sha256": "d58901218cc5af83d7122cb9a38fc8338bbd5ec9a54986bfd553bdf97da1a9d0",
+        "count": 15767
       }
     },
     {
       "id": "fr-60",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 44.4130818,
@@ -5126,15 +5126,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-60-pois.json.gz",
-        "bytes": 344912,
-        "sha256": "3913ddbe3960024ae7945176c49ebce1e301cf5e53674f2b33ecf93652036ce4",
-        "count": 9697
+        "bytes": 345575,
+        "sha256": "dab588c5b39b884b627a37450364791fa5031f7adb8b844c95a5cea23c4d0e1a",
+        "count": 9729
       }
     },
     {
       "id": "fr-61",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 44.4130818,
@@ -5145,15 +5145,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-61-pois.json.gz",
-        "bytes": 183477,
-        "sha256": "24fc29f088a52cf4b1aa7ea693ffd10799f70c0faee9e79fbba08dcd7e499c84",
-        "count": 5767
+        "bytes": 183212,
+        "sha256": "5c7ce6e18d9548976ad27586500ca2aab9116735e344595d66ce0bbc1b4179f7",
+        "count": 5774
       }
     },
     {
       "id": "fr-62",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 44.4130818,
@@ -5164,15 +5164,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-62-pois.json.gz",
-        "bytes": 205401,
-        "sha256": "71975cbbef12c6c135de7c97fa3e932141d1c5df9b4d5feee47fcb4676cfeda4",
-        "count": 6952
+        "bytes": 206377,
+        "sha256": "b8893c00fa9f1e63a628a1b0fd7142f8e29a24470f45e115c433b5633ca7d34c",
+        "count": 7005
       }
     },
     {
       "id": "fr-63",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 44.4130818,
@@ -5183,15 +5183,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-63-pois.json.gz",
-        "bytes": 230217,
-        "sha256": "0e0c09e04c3ac1fb52198defd2749d071739d0b392262ab84402c6c14cbc0139",
-        "count": 7379
+        "bytes": 231644,
+        "sha256": "c959c74b776adda51492738842cfbc9de93a2e724e66e81229084ed00c98a812",
+        "count": 7456
       }
     },
     {
       "id": "fr-64",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 44.4130818,
@@ -5202,15 +5202,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-64-pois.json.gz",
-        "bytes": 312184,
-        "sha256": "df0d3132ae0d0c63ab8e928ffe8668e9897f235acdf7255abb0506e622847fd1",
-        "count": 9662
+        "bytes": 313307,
+        "sha256": "482bbbbc6c48fbb2dbf1997f4fc49fd3ce082ef6fbf8fa03c230c71c7edaad17",
+        "count": 9731
       }
     },
     {
       "id": "fr-65",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5221,15 +5221,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-65-pois.json.gz",
-        "bytes": 362498,
-        "sha256": "8ba24f43578c0df8ebd637a09abb3600ad89e98cdad93b2a6bb00c0d18a16160",
-        "count": 10826
+        "bytes": 362974,
+        "sha256": "b80349cbd54777660dbdd9d93ed264c7232542bf3fb8da7624391d3dde497c3e",
+        "count": 10842
       }
     },
     {
       "id": "fr-66",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5240,15 +5240,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-66-pois.json.gz",
-        "bytes": 309546,
-        "sha256": "2f89b5dfa253b00dce25e318a83aa7291ccfe07ec8f07e9894003aa51606330e",
-        "count": 10491
+        "bytes": 311231,
+        "sha256": "e45f2db731d5100198a124d6d7c51565107d7fed8e52e6a84f26f21816081dcc",
+        "count": 10578
       }
     },
     {
       "id": "fr-67",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5259,15 +5259,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-67-pois.json.gz",
-        "bytes": 567674,
-        "sha256": "2d58e8200ba6730bfb9fe8ec86367a381aa021ce7041ec8551b5a23526d714f8",
-        "count": 19697
+        "bytes": 567790,
+        "sha256": "46bec40af433483afa646c9ec748667b9cf784f2c4c073ff1999e7cb56eafc45",
+        "count": 19736
       }
     },
     {
       "id": "fr-68",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5278,15 +5278,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-68-pois.json.gz",
-        "bytes": 128129,
-        "sha256": "76631ba8abe673a77046af87c218db44ef5f9fcd3f8c2f00c967299a3ef66ea2",
-        "count": 4249
+        "bytes": 128426,
+        "sha256": "b686974f260055cc3973eb7b4b303c653c1aefbb09a00755f128a50729898d62",
+        "count": 4273
       }
     },
     {
       "id": "fr-69",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5297,15 +5297,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-69-pois.json.gz",
-        "bytes": 188680,
-        "sha256": "14ac2ae558b39fbca5f5b90b87af6fc30cb0c85e8cf48f205589ee36ddd11c49",
-        "count": 5861
+        "bytes": 189102,
+        "sha256": "6ff658053586697cc50480cdd6fc3c98d951780feae2b958c677ca0b3c4ef830",
+        "count": 5886
       }
     },
     {
       "id": "fr-70",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5316,15 +5316,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-70-pois.json.gz",
-        "bytes": 203868,
-        "sha256": "af891cdde326b0e3245cfefd2ad1349051998b06c91a15d1bde795a45f9fcf57",
-        "count": 6169
+        "bytes": 204711,
+        "sha256": "b8c2016c3b522c3bca4edf843d59a2423ffd91706efd43ae46253b555e2760c7",
+        "count": 6203
       }
     },
     {
       "id": "fr-71",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5335,15 +5335,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-71-pois.json.gz",
-        "bytes": 328543,
-        "sha256": "23187071911ec1ad4029e9694f4b1cbe8545a323f6a8106c9d1f40ba87701337",
-        "count": 10143
+        "bytes": 328461,
+        "sha256": "d17f567d759d6351ad849e19f1cd5336b27334a54e175d50c26606871e30e713",
+        "count": 10173
       }
     },
     {
       "id": "fr-72",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.7761983,
@@ -5354,15 +5354,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-72-pois.json.gz",
-        "bytes": 370710,
-        "sha256": "0a152316aefa0748920a0f58fc1c33a83103c68a433d72fe02c829cd437bee67",
-        "count": 11514
+        "bytes": 371382,
+        "sha256": "538f289f99daa5ce391bbb2d5284475de38c35c86dcdf3e841d4c7c7739a4c18",
+        "count": 11558
       }
     },
     {
       "id": "fr-73",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 43.1393147,
@@ -5373,15 +5373,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-73-pois.json.gz",
-        "bytes": 426668,
-        "sha256": "f739913b38585a50058d7d18a5276653b0c34594be1dfa73779e0a6cd62c8017",
-        "count": 12150
+        "bytes": 428245,
+        "sha256": "7e3b215b33834b46a6ee61413719aa02febc6ba503d31658ba69c8a7ee751d70",
+        "count": 12188
       }
     },
     {
       "id": "fr-74",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5392,15 +5392,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-74-pois.json.gz",
-        "bytes": 367552,
-        "sha256": "df7cde1d1ba56b6246f11898771ffcb9871f46c270c229dfa4cc18a18a411024",
-        "count": 12232
+        "bytes": 368756,
+        "sha256": "228c025f3f06230c8274777b7c4437f3321129ad240d53843ccbd204333134b0",
+        "count": 12288
       }
     },
     {
       "id": "fr-75",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5411,15 +5411,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-75-pois.json.gz",
-        "bytes": 413934,
-        "sha256": "3916e6f315cd417cd28f33c87a5a71b42032d0ab151a70ad2fed917ba824fef4",
-        "count": 13495
+        "bytes": 413916,
+        "sha256": "239338c9832d2db98abb24a0f58e6d0c63e9f4056abc1f70338ac2082d06f63a",
+        "count": 13534
       }
     },
     {
       "id": "fr-76",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5430,15 +5430,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-76-pois.json.gz",
-        "bytes": 550879,
-        "sha256": "ab8453a5db3d474bb6d79f48e132f160518510d3535f0e91e21afcce9cb785b7",
-        "count": 17328
+        "bytes": 553562,
+        "sha256": "3b106dadaf387f0ed3d9027b2ed57473200fb8c3119803cbf229f6e1d9484045",
+        "count": 17413
       }
     },
     {
       "id": "fr-77",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5449,15 +5449,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-77-pois.json.gz",
-        "bytes": 385959,
-        "sha256": "49cd60db306adb9fe2a5663010585bf988f3f58a481ce2d400e9224a166a6687",
-        "count": 11361
+        "bytes": 387828,
+        "sha256": "262f2ec45f24304bb17fe1c661fb76aaf61aaa5d659a259753941966085fa020",
+        "count": 11425
       }
     },
     {
       "id": "fr-78",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5468,15 +5468,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-78-pois.json.gz",
-        "bytes": 600080,
-        "sha256": "231044bbdcfdd46bdde219c6a92779a64416ca61d02e472bc1f5f9fedfb7791d",
-        "count": 17794
+        "bytes": 603269,
+        "sha256": "90ab012c26f719bed562b645030c8bc9a1d4849a11f4f0e8732f325f7552fcea",
+        "count": 17911
       }
     },
     {
       "id": "fr-79",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5487,15 +5487,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-79-pois.json.gz",
-        "bytes": 428539,
-        "sha256": "a85ff22b461159924f6cabbb7ee13fc51db6affa5ba2e0d5a7a17492e291bf6d",
-        "count": 13150
+        "bytes": 430632,
+        "sha256": "bccef1f380e64cf7e76212350f8b1b3b674c9648ea1c78dbf8793ee2e92a20df",
+        "count": 13218
       }
     },
     {
       "id": "fr-80",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5506,15 +5506,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-80-pois.json.gz",
-        "bytes": 394018,
-        "sha256": "6cf86876ea133797ebc902e4a0b2403dd81b11924d080bd4434f3795ec1e2b05",
-        "count": 11798
+        "bytes": 395870,
+        "sha256": "91502ba0d79cc07152062b8b14911937214f80a3cd3905a3cab9caea42b311c0",
+        "count": 11840
       }
     },
     {
       "id": "fr-81",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 42.5024311,
@@ -5525,15 +5525,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-81-pois.json.gz",
-        "bytes": 151168,
-        "sha256": "84b9b3004f11b73f3a724e6ceffdbb0af6f11629d99fdac0e3630fa38589fefb",
-        "count": 5460
+        "bytes": 151596,
+        "sha256": "8d043a5dccb3f945866395c14e329cf3670847b5071e500f2be68589416b3ec6",
+        "count": 5479
       }
     },
     {
       "id": "fr-82",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.228664,
@@ -5544,15 +5544,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-82-pois.json.gz",
-        "bytes": 441637,
-        "sha256": "ed2b18cf392e6ea722c100fd7acbce018ece40cd2a0af126973c48ae30d746bb",
-        "count": 13687
+        "bytes": 441906,
+        "sha256": "caf077b381a920909e83e187a3e9b834bbd26e8abf211882f281b748842795e5",
+        "count": 13720
       }
     },
     {
       "id": "fr-83",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.228664,
@@ -5563,15 +5563,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-83-pois.json.gz",
-        "bytes": 291933,
-        "sha256": "5eb180d074a003c94995203f0de2c1a4c94fc6bfbc75b897d2c1d3d1900d9fa3",
-        "count": 9731
+        "bytes": 291585,
+        "sha256": "a673d5a267e98d7092b9b759e1a7ff6d7d8255a002b8fc89ab048ff7f006fbd5",
+        "count": 9741
       }
     },
     {
       "id": "fr-84",
       "extract": "france",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.228664,
@@ -5582,9 +5582,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-france/fr-84-pois.json.gz",
-        "bytes": 85276,
-        "sha256": "816bd5b5f5eeef440a82d315465090031e9c97eb7c41aa280ed41198d03c6332",
-        "count": 2779
+        "bytes": 85700,
+        "sha256": "f122a2c0821ee9754a087c33fbd3fffac5f98fc73c403b323f198d859c169bac",
+        "count": 2796
       }
     },
     {
