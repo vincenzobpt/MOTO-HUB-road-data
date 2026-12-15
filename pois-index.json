@@ -4,7 +4,7 @@
     {
       "id": "pt-aveiro",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 40.2788096,
@@ -15,15 +15,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-aveiro-pois.json.gz",
-        "bytes": 320171,
-        "sha256": "04ff4eb577c00f63f090403fdc0024aeacf30d6407604884ea890639821b9b4f",
-        "count": 10877
+        "bytes": 322104,
+        "sha256": "7cb2b4f38b321190051f6b1cf7a4305bf5b9cd5503af46482fd30e83b9e91e5a",
+        "count": 10936
       }
     },
     {
       "id": "pt-beja",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 37.3189368,
@@ -34,15 +34,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-beja-pois.json.gz",
-        "bytes": 143328,
-        "sha256": "1e90ec6f4ee050183a1ce7a28a56d61212639f8050cbc2db55153bfe9c6bb0b9",
-        "count": 4719
+        "bytes": 144277,
+        "sha256": "e19951fe6e954c18cc0d351860dfee26a85644a77aed0dc218f88768e3c5e3ef",
+        "count": 4747
       }
     },
     {
       "id": "pt-braga",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.3187983,
@@ -53,15 +53,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-braga-pois.json.gz",
-        "bytes": 363075,
-        "sha256": "50432cd17ecd4f0498865ca71173d76c413dbaa52887920ac6c8476d1d059bfe",
-        "count": 12061
+        "bytes": 365474,
+        "sha256": "590fcfdeae6283451e7b4b0df10925ad816040082a0b972a91bbf9d997d2d878",
+        "count": 12136
       }
     },
     {
       "id": "pt-braganca",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.0245423,
@@ -72,15 +72,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-braganca-pois.json.gz",
-        "bytes": 111416,
-        "sha256": "f15e8d3d64c5ae1932f9bb9b0a0bfe5c0e12a4c22a623ba7c3c42b394e88f723",
-        "count": 3856
+        "bytes": 111734,
+        "sha256": "1993aa1362a473bbbced048843d092a7c46eb9ab365fdb4820f2b85d9a1bb91e",
+        "count": 3869
       }
     },
     {
       "id": "pt-castelo-branco",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 39.5373649,
@@ -91,15 +91,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-castelo-branco-pois.json.gz",
-        "bytes": 177242,
-        "sha256": "b011fb912c6518cd69e087c9b10d81a743bcd510c4dc126556a4d85ef57cdf3f",
-        "count": 6177
+        "bytes": 179420,
+        "sha256": "e89a90ebb3aa7f4757d30117caffd85ef3771a61560074b5e8bdb3ca81ea3f04",
+        "count": 6249
       }
     },
     {
       "id": "pt-coimbra",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 39.923791,
@@ -110,15 +110,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-coimbra-pois.json.gz",
-        "bytes": 236378,
-        "sha256": "49daec5a08bac099aa1204a67b6175f5337004d04494269767939cd56e0028ef",
-        "count": 7666
+        "bytes": 238989,
+        "sha256": "383c052c6ce7086596b8ef08f048a8e3b59976526c86681bd96b312ed513c736",
+        "count": 7754
       }
     },
     {
       "id": "pt-evora",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 38.1546502,
@@ -129,15 +129,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-evora-pois.json.gz",
-        "bytes": 139655,
-        "sha256": "3b8ee82add38df23675f1463f54871e99fb74a0998f38965f2df1b457fff3012",
-        "count": 4445
+        "bytes": 140533,
+        "sha256": "dd6fe3297aafff783507973d2061e112712818fe614bf78ae8d10d3afdc4ac67",
+        "count": 4468
       }
     },
     {
       "id": "pt-faro",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 36.9599679,
@@ -148,15 +148,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-faro-pois.json.gz",
-        "bytes": 301365,
-        "sha256": "81fdc5d81dd5f55764b462ea2ce5d917f73e0d15fc242b4d63c8a19f8e8f59dc",
-        "count": 9741
+        "bytes": 303286,
+        "sha256": "7a717c6c4cdcd8c98e350e74531542979f657cddaeb0980aeb9e82cc157c63fe",
+        "count": 9775
       }
     },
     {
       "id": "pt-guarda",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 40.2299187,
@@ -167,15 +167,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-guarda-pois.json.gz",
-        "bytes": 170249,
-        "sha256": "a02721ebf9484da0169c674b85c723b7af6e9b42f56b48792ea83ac0efc9bb39",
-        "count": 5907
+        "bytes": 171106,
+        "sha256": "095f91f7c49eb3b0966289b8c69f3b55afca4cb40b9c262a54b6ef0d87f2089e",
+        "count": 5935
       }
     },
     {
       "id": "pt-leiria",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 39.2115773,
@@ -186,15 +186,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-leiria-pois.json.gz",
-        "bytes": 317092,
-        "sha256": "5ffb6daf9699db46ca6c5b977df289fec040ba9e2ac8df9ef98d9399e31270a2",
-        "count": 10604
+        "bytes": 323100,
+        "sha256": "20f2e831fd7657f492b4cc3322d1eba0d76805a4048b8f992445ed94cb503db1",
+        "count": 10776
       }
     },
     {
       "id": "pt-lisboa",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 38.6731469,
@@ -205,15 +205,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-lisboa-pois.json.gz",
-        "bytes": 769199,
-        "sha256": "f18aaea7c3a961a36b49d0ce419503e913e77e0e80900671fb38198430cc4116",
-        "count": 23709
+        "bytes": 776866,
+        "sha256": "2639f4c44b7a6c33e4e845fb17fd368aa2cff0606c1b489f35a0f50978c0615c",
+        "count": 23917
       }
     },
     {
       "id": "pt-portalegre",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 38.7514974,
@@ -224,15 +224,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-portalegre-pois.json.gz",
-        "bytes": 108148,
-        "sha256": "4cd1572fbd9e6eac4d52bffb841eefeab854c7889cf1ab5ae55eb74f86925a53",
-        "count": 3558
+        "bytes": 111120,
+        "sha256": "bb3c6f828521c3117c55bd99a7a64a804a5c742e582ac7d242d37eb09c2f17d5",
+        "count": 3645
       }
     },
     {
       "id": "pt-porto",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.0013802,
@@ -243,15 +243,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-porto-pois.json.gz",
-        "bytes": 572861,
-        "sha256": "663c5eab6adabe8b6f8ac9b77f5a7cce4a3d5ee5c1235322f8d54089ed7705fb",
-        "count": 18491
+        "bytes": 580305,
+        "sha256": "938143548307b3f9a411f3fb13b97071f5893251abd3399618871abfbde40d26",
+        "count": 18658
       }
     },
     {
       "id": "pt-santarem",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 38.7314904,
@@ -262,15 +262,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-santarem-pois.json.gz",
-        "bytes": 266109,
-        "sha256": "0a0317d7918d0b5408b4eb66a083a6d205b14150e17b72dc81b5253730d932cb",
-        "count": 8878
+        "bytes": 271843,
+        "sha256": "ecc187f42b1de702ba904c7e12e05d69a334f9fe8fda00d56dc5717efadcd79c",
+        "count": 9037
       }
     },
     {
       "id": "pt-setubal",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 37.7493933,
@@ -281,15 +281,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-setubal-pois.json.gz",
-        "bytes": 722295,
-        "sha256": "cae4c8a45c83f15baa25c58be15f18327e01d99f771d1d66be0809da6b71d22a",
-        "count": 22150
+        "bytes": 729506,
+        "sha256": "33d2e2e30fb61094f142ffad329d89106f81c1e907d7ed54014eb4649372f7df",
+        "count": 22338
       }
     },
     {
       "id": "pt-viana-do-castelo",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.6063807,
@@ -300,15 +300,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-viana-do-castelo-pois.json.gz",
-        "bytes": 173002,
-        "sha256": "a1f6e10bb6ee2dd4fc7211e156f50804324dbe1cfffb0fc02d471e25f6e2f701",
-        "count": 5957
+        "bytes": 173837,
+        "sha256": "cf7846222a6a807dfb1bc4c5581c1fc031cfc1e4c22f4722dc323836bea450c4",
+        "count": 5982
       }
     },
     {
       "id": "pt-vila-real",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 41.1187322,
@@ -319,15 +319,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-vila-real-pois.json.gz",
-        "bytes": 204894,
-        "sha256": "7ebe8698cca91b059a5c4e8ebf17db8c5d119836300ca0b8ecd60d110a26a445",
-        "count": 7217
+        "bytes": 206447,
+        "sha256": "b2d4f23c05736ecad14f8443d6fd21147ec37f8454d38934a221b4478fe38b84",
+        "count": 7277
       }
     },
     {
       "id": "pt-viseu",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 40.3226383,
@@ -338,15 +338,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-viseu-pois.json.gz",
-        "bytes": 268003,
-        "sha256": "924ae5831cf46112177ac9b27ca63975a4fe0ed09709e626864dc5817b259d13",
-        "count": 9187
+        "bytes": 269923,
+        "sha256": "2b19549c590588dc24b5ec1818850b1d4b5f4bb0567d299363c52c8b68e39d69",
+        "count": 9243
       }
     },
     {
       "id": "pt-acores",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 36.9276305,
@@ -357,15 +357,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-acores-pois.json.gz",
-        "bytes": 169706,
-        "sha256": "e92f9ab80b0c00fd0729ba35f5934c7e975792b1e9c369e3a3fbf9ed9f392c0d",
-        "count": 5772
+        "bytes": 169475,
+        "sha256": "359376150877367230648a0c7133d1cf59531dc9be88bbeb50ddb2f6b0f0adf8",
+        "count": 5779
       }
     },
     {
       "id": "pt-madeira",
       "extract": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 30.0287783,
@@ -376,9 +376,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-portugal/pt-madeira-pois.json.gz",
-        "bytes": 181346,
-        "sha256": "8b7bcae2944e10ffb9b975b1ea59dafc2ae5dc5368da6ae0fe62dd6ac40e8b9d",
-        "count": 6497
+        "bytes": 182069,
+        "sha256": "f0b6d863edf06ce49c9f2002f2ee9080977fca7752eb560905e6ff12e41b3693",
+        "count": 6516
       }
     },
     {
@@ -2835,7 +2835,7 @@
     {
       "id": "by-1",
       "extract": "belarus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.694127,
@@ -2846,15 +2846,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-belarus/by-1-pois.json.gz",
-        "bytes": 796435,
-        "sha256": "e9e2700de3a2ccb0b85ed84504c07e29b52847871ddcd76c0d17e58151ef5613",
-        "count": 23087
+        "bytes": 797923,
+        "sha256": "7af291779e51fa225f14468c36480a1c6f2293b0370bd1af5e46dc429f32a922",
+        "count": 23116
       }
     },
     {
       "id": "by-2",
       "extract": "belarus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.694127,
@@ -2865,15 +2865,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-belarus/by-2-pois.json.gz",
-        "bytes": 369626,
-        "sha256": "4841aea633fde8432923f2ff143c883b0512a4f2e1365530ba57e1b39fd474e8",
-        "count": 11934
+        "bytes": 371156,
+        "sha256": "20f65edc5fc7093ff3ac5ce3f797a710c1941cf1cf835e6741e175885f5d7ff2",
+        "count": 11976
       }
     },
     {
       "id": "by-3",
       "extract": "belarus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 51.224408,
@@ -2884,15 +2884,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-belarus/by-3-pois.json.gz",
-        "bytes": 612680,
-        "sha256": "cc57d900893a436e30f5ab5d16029a878d91ff999d291d67e4e40fe35ce3c587",
-        "count": 18053
+        "bytes": 613915,
+        "sha256": "b8ddfcaf88ab1f3bc32563dc4d90d110d510979cb015350dee990ace75fe2e7c",
+        "count": 18084
       }
     },
     {
       "id": "by-4",
       "extract": "belarus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 51.224408,
@@ -2903,8 +2903,8 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-belarus/by-4-pois.json.gz",
-        "bytes": 303651,
-        "sha256": "64e1be899f00e2acabd28c3679161ed9588e8d2dd2aba1de3eb7f322ce3e489d",
+        "bytes": 303656,
+        "sha256": "433afe752dfc31058c35111610528722e7fd9e2890b7d609fb8170820b3af06c",
         "count": 9755
       }
     },
@@ -8041,7 +8041,7 @@
     {
       "id": "im-1",
       "extract": "isle-of-man",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.72236,
@@ -8052,9 +8052,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-isle-of-man/im-1-pois.json.gz",
-        "bytes": 55638,
-        "sha256": "9974c88b3728e8dfada802fb042acae212966d5183cb01bd52a21dcdb32d6749",
-        "count": 1810
+        "bytes": 56035,
+        "sha256": "8ec96060b7641e91cd3574d2b0b99bd1447ec652b97bf17901f4d732612396c3",
+        "count": 1821
       }
     },
     {
@@ -8136,7 +8136,7 @@
     {
       "id": "lt-1",
       "extract": "lithuania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 55.162748,
@@ -8147,15 +8147,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-lithuania/lt-1-pois.json.gz",
-        "bytes": 138781,
-        "sha256": "29e074d7224462cfb45cfb20b91f1792f46cd5babcc8c379e9cb7172d63d6060",
-        "count": 4132
+        "bytes": 138973,
+        "sha256": "df615c641f77e65d8fa2df3689313b920fa8376a9a1bd39193bda946d001e39d",
+        "count": 4140
       }
     },
     {
       "id": "lt-2",
       "extract": "lithuania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.882206,
@@ -8166,15 +8166,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-lithuania/lt-2-pois.json.gz",
-        "bytes": 272658,
-        "sha256": "6963675b04d488bc591f099a48c3b1ab1b243457c5bee824e3db84f4b6e5421f",
-        "count": 8432
+        "bytes": 272948,
+        "sha256": "204aa91b47d62cf874204f8af30f57ac5ecedb83be776c77d1254a931a271ab0",
+        "count": 8445
       }
     },
     {
       "id": "lt-3",
       "extract": "lithuania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.882206,
@@ -8185,9 +8185,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-lithuania/lt-3-pois.json.gz",
-        "bytes": 337794,
-        "sha256": "393b6936e19fc63eb5e42c9ac06bb27b1ef048ee52c14e02c7e737c2ddd54f02",
-        "count": 9981
+        "bytes": 339122,
+        "sha256": "3ec1d5a439f111f9eb61b5f1afe9bad1a9586093cfa9209f734eee509e41dc9d",
+        "count": 10040
       }
     },
     {
@@ -11556,7 +11556,7 @@
     {
       "id": "gb-ireland-and-northern-ireland-1",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 54.6292775,
@@ -11567,15 +11567,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/gb-ireland-and-northern-ireland-1-pois.json.gz",
-        "bytes": 229941,
-        "sha256": "25e8e97951d9a9521bcd56670fb8ab8c0b723de0a75247d5f6062c50e65eaae5",
-        "count": 7715
+        "bytes": 232847,
+        "sha256": "69445423dfb2928ffac40d6b1b66e01d5e9db86b5a11d2126865a491b671979a",
+        "count": 7822
       }
     },
     {
       "id": "gb-ireland-and-northern-ireland-2",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 54.0727144,
@@ -11586,15 +11586,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/gb-ireland-and-northern-ireland-2-pois.json.gz",
-        "bytes": 87209,
-        "sha256": "a3f33f18f317b92bfc8b5432269dd78ca89c06d4d906e5c78484c43c7c4b474e",
-        "count": 3018
+        "bytes": 87692,
+        "sha256": "21b62a8c1286702b1af71815240b640e741e2aec0043295e98b4a6b39021a12f",
+        "count": 3026
       }
     },
     {
       "id": "ie-1",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.5161513,
@@ -11605,15 +11605,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-1-pois.json.gz",
-        "bytes": 160149,
-        "sha256": "451b13bec6d3dcc53ed45fc28793dd3b4794bf8373fe31a5c0dd17fa53fef5e4",
-        "count": 5660
+        "bytes": 160909,
+        "sha256": "83c7c2d44503555451a6964bffbb817450381d3a5eaa390161da5900dcdfa95c",
+        "count": 5688
       }
     },
     {
       "id": "gb-ireland-and-northern-ireland-3",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.5161513,
@@ -11624,15 +11624,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/gb-ireland-and-northern-ireland-3-pois.json.gz",
-        "bytes": 228776,
-        "sha256": "053486026cb8217e52107de31209ba580f48ca22b11abb32353c41050f24167f",
-        "count": 7788
+        "bytes": 234951,
+        "sha256": "e53083a77859c74e0d200057c465c38457b97287d793f468acb383e73f08beb6",
+        "count": 7994
       }
     },
     {
       "id": "ie-2",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 53.5161513,
@@ -11643,15 +11643,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-2-pois.json.gz",
-        "bytes": 101549,
-        "sha256": "41c7a116155cf2d280728f128f872e79fcc00fbc697eee1416984f12f19f78a3",
-        "count": 3605
+        "bytes": 102290,
+        "sha256": "d951faa67c2a9043d06babce082a117b13079f4653be3ad000d34ba79ec8e461",
+        "count": 3629
       }
     },
     {
       "id": "ie-3",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 52.403025,
@@ -11662,15 +11662,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-3-pois.json.gz",
-        "bytes": 276300,
-        "sha256": "717f883420a6ab82403a9312b54e7b9ee2c845a3ed49823430ec472b1e0a1613",
-        "count": 9107
+        "bytes": 277406,
+        "sha256": "0ca8dbd050e4e066ac8e5e43b11f4792a0fd6e788e0facc6db467e188d670c49",
+        "count": 9142
       }
     },
     {
       "id": "ie-4",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 52.403025,
@@ -11681,15 +11681,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-4-pois.json.gz",
-        "bytes": 246767,
-        "sha256": "97bffeb44a88df89b140a751c7ecad0c2126f95622a0d16102c2f0b2310febeb",
-        "count": 8562
+        "bytes": 247549,
+        "sha256": "caebf01d60926240bed6161fa98b5aef0d20961e4d85fe1c6ad7cb7353d93f48",
+        "count": 8590
       }
     },
     {
       "id": "ie-5",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 52.403025,
@@ -11700,15 +11700,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-5-pois.json.gz",
-        "bytes": 403832,
-        "sha256": "cd42eb7c7fb7d1501a816950ab0ea4737e277616b51d51a7c85cf771890b9968",
-        "count": 12348
+        "bytes": 404990,
+        "sha256": "7f2e0edc55de5a1f4442d5ddb7b67014f1cac0950f55da44ac682d00bc528cf4",
+        "count": 12379
       }
     },
     {
       "id": "ie-6",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 51.2898988,
@@ -11719,15 +11719,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-6-pois.json.gz",
-        "bytes": 129177,
-        "sha256": "86dd6716a9c04357f2a1af969d8d89d2c9e99b1aa97f199036f2b30ee70cbd4d",
-        "count": 4253
+        "bytes": 129829,
+        "sha256": "3e7bd94cbcf1fe4827dc2062b6bc76d1e7e0f28db75cb0050786ea8ec862cb71",
+        "count": 4273
       }
     },
     {
       "id": "ie-7",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 51.2898988,
@@ -11738,15 +11738,15 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-7-pois.json.gz",
-        "bytes": 185896,
-        "sha256": "f2464cb8ff3ac66654f89c2b35df71fd82503009f7c8394989915df594623fdc",
-        "count": 5964
+        "bytes": 186956,
+        "sha256": "b3c8e862b447430a9c4ac6c8ebc34c93a314d35a5d9eb5b03631252717e1b7be",
+        "count": 5995
       }
     },
     {
       "id": "ie-8",
       "extract": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "boxes": [
         {
           "south": 50.1767725,
@@ -11757,9 +11757,9 @@
       ],
       "pois": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/pois-ireland-and-northern-ireland/ie-8-pois.json.gz",
-        "bytes": 114589,
-        "sha256": "c787d795778104f83ae355cc3b4a45ba608457e52449c313d39d401e209c5f26",
-        "count": 3780
+        "bytes": 114804,
+        "sha256": "e55271b923f072c3856a3e7aba49168508197404557a2e2a979aa6877b87289d",
+        "count": 3785
       }
     }
   ]

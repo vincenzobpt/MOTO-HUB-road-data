@@ -3,7 +3,7 @@
   "extracts": [
     {
       "id": "portugal",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "PT"
       ],
@@ -131,15 +131,15 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/portugal-cameras.json",
-        "bytes": 34269,
-        "sha256": "414e3984f7423a9ccb0fffc5e574cade89e7954c24ed2c74b9707d8b4601d3e9",
-        "count": 301
+        "bytes": 31819,
+        "sha256": "8d4b583a870290c73a8f8bedf6747b028d825d2636d6609d990cfc510a24f532",
+        "count": 278
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/portugal-passes.json",
-        "bytes": 2249,
-        "sha256": "cbced3ce049e1611634f66082aa4723fe8916068196fb62aa0eae6e9dd8bb8bf",
-        "count": 23
+        "bytes": 2148,
+        "sha256": "5f87e2cae8e23b084300382f5c537e0718d7bf09b85be3597331593f87b182c7",
+        "count": 22
       }
     },
     {
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "belarus",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "BY"
       ],
@@ -1118,9 +1118,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/belarus-cameras.json",
-        "bytes": 63690,
-        "sha256": "5d643b52f69d259979c8c76dde24cbade2983f9098864d5065a0d2a3b1689004",
-        "count": 575
+        "bytes": 64310,
+        "sha256": "1be7b7d19ccc3550b7b800157405336a71a35c21364aa6f057975ac0a90ee0b4",
+        "count": 581
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/belarus-passes.json",
@@ -3108,7 +3108,7 @@
     },
     {
       "id": "isle-of-man",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "IM"
       ],
@@ -3201,7 +3201,7 @@
     },
     {
       "id": "lithuania",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "LT"
       ],
@@ -3227,9 +3227,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/lithuania-cameras.json",
-        "bytes": 35623,
-        "sha256": "4d29380e6f39d1d1555c71359e82bc8119453c0b2a4cf7a3d218f0db09a3b6ad",
-        "count": 365
+        "bytes": 36265,
+        "sha256": "fe8d77626586d6ae373372b31eade3a396906e8b9111dd0c4a2143770e3f38d8",
+        "count": 372
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/lithuania-passes.json",
@@ -4596,7 +4596,7 @@
     },
     {
       "id": "ireland-and-northern-ireland",
-      "rev": "2026-11-01",
+      "rev": "2026-12-14",
       "countries": [
         "GB",
         "IE"
@@ -4671,9 +4671,9 @@
       ],
       "cameras": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/ireland-and-northern-ireland-cameras.json",
-        "bytes": 2852,
-        "sha256": "67cb78e6b7e6638c6e9fa8b66cbe38f476d0be6cb5c34cbca21e1439a07944bb",
-        "count": 26
+        "bytes": 2976,
+        "sha256": "ce17005bc994c4bad995360594f725ee477541406f5a1aa67c0506c555670ab6",
+        "count": 27
       },
       "passes": {
         "url": "https://github.com/vincenzobpt/MOTO-HUB-road-data/releases/download/points/ireland-and-northern-ireland-passes.json",
